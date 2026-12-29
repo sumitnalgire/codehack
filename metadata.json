@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "AI-Powered Project Brief Analyzer that transforms vague client requests into structured, actionable project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
